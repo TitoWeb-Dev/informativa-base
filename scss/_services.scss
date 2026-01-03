@@ -1,0 +1,141 @@
+@import 'variables';
+
+.services {
+  padding: 70px 20px;
+  background-color: $bg-color; // blanco
+  color: $primary-color;
+
+  .section-title {
+    text-align: center;
+    font-size: 2.4rem;
+    color: $secondary-color;
+    margin-bottom: 40px;
+  }
+
+  /* FILA: grid 2 columnas, alterna con .reverse */
+  .service-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 56px;
+
+    &.reverse { direction: ltr; /* para orden visual */ }
+
+    &.center {
+      grid-template-columns: 1fr 1fr;
+      justify-items: center;
+    }
+
+    /* Card textual */
+    .service-card {
+      background: $card-bg; // color suave (definido en variables)
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 8px 30px rgba(16,24,40,0.06);
+      max-width: 600px;
+      margin: 0 auto;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+      text-align: left;
+
+      &:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 14px 40px rgba(16,24,40,0.09);
+      }
+
+      h3 {
+        margin: 0 0 12px;
+        color: $primary-color;
+        font-size: 1.5rem;
+      }
+      p {
+        margin-bottom: 14px;
+        color: $primary-color;
+        line-height: 1.6;
+      }
+      .service-features {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+
+        li {
+          background: rgba(0,0,0,0.04);
+          color: $primary-color;
+          padding: 6px 10px;
+          border-radius: 8px;
+          font-size: 0.9rem;
+        }
+      }
+
+      &.center-card { text-align: center; }
+    }
+
+    /* Collage de imágenes en mosaico */
+    .service-collage {
+      width: 100%;
+      max-width: 560px;
+      margin: 0 auto;
+
+      .collage-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 1fr;
+        gap: 12px;
+
+        .c-item {
+          border-radius: 10px;
+          overflow: hidden;
+          background: #f7f7f7;
+          min-height: 100px;
+          display: block;
+
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.35s ease;
+          }
+
+          &:hover img { transform: scale(1.06); }
+        }
+
+        /* variaciones para dar dinamismo */
+        .large { grid-row: span 2; grid-column: span 2; min-height: 260px; }
+        .tall  { grid-row: span 2; min-height: 260px; }
+        .wide  { grid-column: span 2; min-height: 160px; }
+      }
+
+      /* versión pequeña (center row) */
+      &.small .collage-grid.small-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        .c-item { min-height: 110px; }
+      }
+    }
+  }
+
+  /* Responsive: apilar en móvil */
+  @media (max-width: $breakpoint-md) {
+    .service-row {
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-bottom: 36px;
+
+      &.reverse {
+        /* en móvil mantenemos card primero para consistencia */
+      }
+
+      .service-collage .collage-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .service-card { max-width: 100%; padding: 22px; }
+    }
+  }
+}
+
+

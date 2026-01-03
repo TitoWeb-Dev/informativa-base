@@ -1,0 +1,62 @@
+@import 'variables';
+
+.gallery {
+  padding: $padding-section 20px;
+  background-color: $bg-color; // blanco
+  text-align: center;
+
+  h2 {
+    font-size: 2.2rem;
+    margin-bottom: 32px;
+    color: $secondary-color;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 1px;    // << unidad muy pequeña para precisión
+    gap: 18px;
+    align-items: start;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .gallery-item {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;         // mantiene el border-radius
+    background-color: #f7f7f7;
+    transition: transform 0.32s cubic-bezier(.2,.9,.3,1), box-shadow 0.32s ease;
+    cursor: pointer;
+
+    img {
+      width: 100%;
+      height: auto;          // << importante: altura automática, no forzada
+      display: block;
+      object-fit: initial;   // evita crop por object-fit
+      transition: transform 0.35s ease;
+    }
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(16,24,40,0.12);
+    }
+
+    &:hover img {
+      transform: scale(1.06);
+    }
+  }
+
+  /* Si quieres jerarquía visual, usa data-size en HTML en lugar de max-height */
+  .gallery-item[data-size="lg"] { /* opcional visual tweak */ }
+  .gallery-item[data-size="md"] { }
+  .gallery-item[data-size="sm"] { }
+
+  @media (max-width: 1024px) {
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 600px) {
+    .gallery-grid { grid-template-columns: repeat(1, 1fr); gap: 12px; }
+  }
+}

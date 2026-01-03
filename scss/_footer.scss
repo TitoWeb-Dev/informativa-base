@@ -1,0 +1,16 @@
+@import 'variables';
+
+footer {
+    background-color: $primary-color;
+    color: $text-color;
+    padding: 40px 20px;
+    text-align: center;
+
+    .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        font-size: 0.9rem;
+        color: lighten($text-color, 20%);
+    }
+}
+

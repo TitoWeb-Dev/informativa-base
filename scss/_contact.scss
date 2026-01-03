@@ -1,0 +1,23 @@
+@import 'variables';
+
+.contact {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: $bg-color; // blanco
+    color: $primary-color;
+
+    h2 { font-size: 2rem; color: $secondary-color; margin-bottom: 10px; }
+    p  { margin-bottom: 20px; }
+
+    .contact-icons {
+        display: flex; justify-content: center; gap: 20px;
+
+        a {
+            color: $primary-color;
+            font-size: 1.5rem;
+            transition: color 0.3s ease;
+            &:hover { color: $secondary-color; }
+        }
+    }
+}
+

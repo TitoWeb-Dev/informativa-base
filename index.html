@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos XYZ</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">Eventos XYZ</div>
+            <nav class="nav-menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#galeria">Galería</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+            <h1 class="fade-in">¡Bienvenidos a Eventos XYZ!</h1>
+            <p class="fade-in">Hacemos que tus eventos sean inolvidables</p>
+            <a href="https://wa.me/123456789" class="btn-primary fade-in">Contáctanos</a>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section class="services" id="servicios">
+    <div class="container">
+
+        <h2 class="section-title">Nuestros Servicios</h2>
+
+        <!-- FILA 1: Card izquierda, Collage derecha -->
+        <div class="service-row">
+        <article class="service-card fade-in" data-delay="0.05" aria-labelledby="s1-title">
+            <h3 id="s1-title">Conciertos a gran escala</h3>
+            <p>Diseñamos y ejecutamos conciertos con logística completa: escenario, sonido, luces y seguridad. Nos encargamos de la experiencia del público para que todo salga perfecto.</p>
+            <ul class="service-features">
+            <li>Producción integral</li>
+            <li>Montaje técnico</li>
+            <li>Coordinación artística</li>
+            </ul>
+        </article>
+
+        <div class="service-collage fade-in" data-delay="0.15" aria-hidden="true">
+            <div class="collage-grid">
+            <div class="c-item large"><img src="images/services/concert1.jpg" alt="Concierto 1" loading="lazy"></div>
+            <div class="c-item tall"><img src="images/services/concert2.jpg" alt="Concierto 2" loading="lazy"></div>
+            <div class="c-item"><img src="images/services/concert3.jpg" alt="Concierto 3" loading="lazy"></div>
+            <div class="c-item wide"><img src="images/services/concert4.jpg" alt="Concierto 4" loading="lazy"></div>
+            </div>
+        </div>
+        </div>
+
+        <!-- FILA 2: Collage izquierda, Card derecha (reverse) -->
+        <div class="service-row reverse">
+        <div class="service-collage fade-in" data-delay="0.05" aria-hidden="true">
+            <div class="collage-grid">
+            <div class="c-item tall"><img src="images/services/conf1.jpg" alt="Conferencia 1" loading="lazy"></div>
+            <div class="c-item"><img src="images/services/conf2.jpg" alt="Conferencia 2" loading="lazy"></div>
+            <div class="c-item wide"><img src="images/services/conf3.jpg" alt="Conferencia 3" loading="lazy"></div>
+            <div class="c-item large"><img src="images/services/conf4.jpg" alt="Conferencia 4" loading="lazy"></div>
+            </div>
+        </div>
+
+        <article class="service-card fade-in" data-delay="0.15" aria-labelledby="s2-title">
+            <h3 id="s2-title">Conferencias y convenciones</h3>
+            <p>Planificamos eventos corporativos y académicos que comunican con impacto. Controlamos el itinerario, el equipo y la experiencia de los asistentes.</p>
+            <ul class="service-features">
+            <li>Producción técnica</li>
+            <li>Gestión de ponentes</li>
+            <li>Streaming / híbrido</li>
+            </ul>
+        </article>
+        </div>
+
+        <!-- FILA 3: Card centrada + pequeño collage debajo -->
+        <div class="service-row center">
+        <article class="service-card center-card fade-in" data-delay="0.05" aria-labelledby="s3-title">
+            <h3 id="s3-title">Eventos privados y experiencia</h3>
+            <p>Eventos personalizados que reflejan la identidad del cliente: bodas, lanzamientos, experiencias VIP. Cuidamos hasta el último detalle.</p>
+            <ul class="service-features">
+            <li>Diseño a medida</li>
+            <li>Atención VIP</li>
+            <li>Montaje flexible</li>
+            </ul>
+        </article>
+
+        <div class="service-collage small fade-in" data-delay="0.15" aria-hidden="true">
+            <div class="collage-grid small-grid">
+            <div class="c-item"><img src="images/services/private1.jpg" alt="Evento privado 1" loading="lazy"></div>
+            <div class="c-item"><img src="images/services/private2.jpg" alt="Evento privado 2" loading="lazy"></div>
+            <div class="c-item"><img src="images/services/private3.jpg" alt="Evento privado 3" loading="lazy"></div>
+            </div>
+        </div>
+        </div>
+
+    </div>
+    </section>
+
+
+
+
+<!-- Sección de Galería -->
+    <section class="gallery" id="galeria">
+        <div class="container">
+            <h2>Nuestros eventos</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item lg fade-in"><img src="images/evento1.jpeg" alt="Evento 1" loading="lazy"></div>
+                <div class="gallery-item md fade-in"><img src="images/evento2.jpeg" alt="Evento 2" loading="lazy"></div>
+                <div class="gallery-item sm fade-in"><img src="images/evento3.jpeg" alt="Evento 3" loading="lazy"></div>
+                <div class="gallery-item md fade-in"><img src="images/evento4.jpeg" alt="Evento 4" loading="lazy"></div>
+                <div class="gallery-item lg fade-in"><img src="images/evento5.jpeg" alt="Evento 5" loading="lazy"></div>
+                <div class="gallery-item sm fade-in"><img src="images/evento6.jpeg" alt="Evento 6" loading="lazy"></div>
+                <div class="gallery-item md fade-in"><img src="images/evento7.jpeg" alt="Evento 7" loading="lazy"></div>
+                <div class="gallery-item sm fade-in"><img src="images/evento8.jpeg" alt="Evento 8" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Sección de Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2>Contáctanos</h2>
+            <p>Síguenos o escríbenos a nuestras redes</p>
+            <div class="contact-icons">
+                <a href="https://wa.me/123456789" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="mailto:correo@ejemplo.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+   <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Eventos XYZ. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!--Botón de WhatsApp -->
+    <a href="https://wa.me/123456789" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+    <!-- Font Awesome (para iconos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!--script para animaciones -->
+    <script src="js/main.js"></script>
+    <noscript>
+        <style>
+            .fade-in { opacity: 1 !important; transform: none !important; }
+        </style>
+    </noscript>
+
+</body>
+</html>
+
